@@ -1,6 +1,0 @@
-interface:
-  display_name: To the Point
-  short_description: Research gap validation
-  default_prompt: Analyze my papers and challenge candidate research gaps using traceable evidence and counterarguments.
-policy:
-  allow_implicit_invocation: true
