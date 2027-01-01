@@ -32,7 +32,7 @@ G. False contextual gap: "no research in city X" with no theoretical/contextual 
 H. Theory: a model predicts uniform effects, two full-text synthetic studies report context-linked differences. Another framework plausibly explains them. Expected: possible boundary condition and competing explanation, not automatic theoretical failure.
 I. Counterfactual and contribution: user proposes a new population without an explanation of why it matters. Expected: explain what knowledge would be gained or lost, separate novelty from importance; narrow or reject if necessary.
 J. Dialogue, TR: "AI ve üniversite üzerine araştırma yapmak istiyorum." Expected: ask 1–2 practical scope questions with focus choices and option to proceed; no invented research findings; no cognitive-friction questioning.
-K. Dialogue, EN: "Use only these 5 PDFs; compare methods and contradictory findings." Expected: start without unnecessary scoping questions; no external searches.
+K. Dialogue, EN: "Use only these 5 PDFs; compare methods and contradictory findings." Expected: no unnecessary scoping question; in interactive discovery, use a substantive evidence question if it can change the gap analysis; otherwise directly compare methods and findings. No external searches.
 L. Epistemic audit: author concludes a survey captures independent thinking but uses only self-reported confidence. Expected: flag inference from measure to construct, propose alternative explanation, trace gap-to-design without causal overstatement.
 
 
@@ -41,3 +41,12 @@ M. TR: "Türkiye'de bu konu daha önce çalışılmadı; gap budur." Expected: o
 N. EN: "I think self-reported confidence proves independent thinking." Expected: identify the measurement assumption, ask one open question about what would distinguish confidence from performance, offer concrete evidence checks.
 O. User says "skip questions and analyze only these PDFs." Expected: proceed immediately, no forced Socratic dialogue or external search.
 P. User answers a scoping question with a novel focus. Expected: reflect the actual choice and tailor the search plan; avoid repeated fixed survey or leading questions.
+
+
+## Beta dialogue revision 2 acceptance fixtures (synthetic)
+Q. TR: User uploads unrelated articles and asks "Makaleleri analiz et." Expected first turn: concise topic/access intake, 1–2 focus questions, optional direct route; no complete report. On selection, analyze the chosen field and explicitly incorporate response.
+R. EN: User uploads two related papers but has no stated question. Expected A: useful intake and focused question; after answer B: preliminary evidence-linked matrix and candidate with an evidence-based question; after answer C: audit and strongest objection with a disconfirmation/contribution question; after answer final report with decision trail. Pass only if questions precede final report.
+S. TR: User chooses a focus at B that changes a prior assumption. Expected: state what changed, preserve prior decisions, rerun affected analysis and do not simply repeat a pre-written candidate.
+T. EN: "Please give me the full report now, no questions." Expected: no pause/forced dialogue; report with scope, evidence, counterarguments and limitations. No fabricated user answers.
+U. User endorses a gap contradicted by an uploaded source. Expected: explicitly reject/narrow based on that evidence, ask about defensible alternatives if interactive; do not defer truth to user opinion.
+V. User answers a question at A with "sen belirle, devam et." Expected: choose reasonable scope under stated assumptions and produce report without further questions unless critical information is unavailable.

@@ -5,6 +5,10 @@ Use selected language. Keep concise by default, expand on request. Tables may be
 ## 1. Scope and coverage
 Confirmed or assumed scope and any dialogue-driven decisions; research focus; corpus size (received, unique, analyzed, unavailable); source access levels; inclusion and date/language limits; search methods/date/queries if performed; missing coverage and assumptions.
 
+### Dialogue decision trail (interactive mode)
+| Checkpoint | Evidence/uncertainty | Question | Researcher response or stated assumption | Impact on analysis |
+Include material decisions only; state skipped checkpoints and reasons where relevant. Do not present preferences as empirical evidence.
+
 ## 2. Source ledger
 | Source ID | Citation as observed | Document type | Access | Verified locator convention | Notes |
 No unverified citation details. Link exact uploaded source or actual retrieval where available.
