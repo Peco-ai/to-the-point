@@ -26,13 +26,22 @@ Download the release source ZIP, unzip it, and locate `skills/to-the-point/`. Ke
 
 ### Claude (web or desktop)
 
-1. Download the standalone `to-the-point-skill-v1.2.0.zip` asset from the release page, if available. Alternatively, compress only the complete `skills/to-the-point/` directory into a ZIP whose top-level folder is `to-the-point/`.
-2. Sign in to Claude, and enable code execution/file creation if your account requires it.
-3. Open **Customize → Skills** (the menu may vary), select **+ → Create skill → Upload a skill**, and upload the ZIP.
-4. Enable the skill, start a new chat, and upload your papers or enter a research question.
-5. Ask Claude to use To the Point. If the skill upload feature is absent, check plan or workspace settings.
 
-Official guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+1. Download `to-the-point-skill-v1.2.0.zip` from the
+   [release page](https://github.com/Peco-ai/to-the-point/releases/tag/v1.2.0-beta).
+2. Sign in to your Claude account.
+3. Depending on your interface, follow one of these paths:
+   - Plugins → Add → Upload plugin
+   - Customize → Skills → Create skill → Upload a skill
+4. Upload the ZIP file without extracting it.
+5. Select "Try in chat" or start a new conversation
+   with the skill enabled.
+6. Upload your academic papers and ask Claude to use
+   To the Point to evaluate potential research gaps.
+
+**Compatibility:** Installation has been successfully
+tested on Claude Free. Usage limits and feature
+availability may vary by account.
 
 ### Claude Code
 
