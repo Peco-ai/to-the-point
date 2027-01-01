@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use To the Point in your research, please cite it."
+title: "To the Point: A Socratic AI Agent Skill for Critical Research Gap Discovery and Validation"
+type: software
+authors:
+  - name: "Peco-ai"
+version: "1.2.0-beta"
+date-released: 2027-01-02
+license: MIT
+repository-code: "https://github.com/Peco-ai/to-the-point"
+keywords:
+  - research gap
+  - literature review
+  - critical thinking
+  - Socratic dialogue
+  - academic research
+  - agent skills
+  - artificial intelligence
