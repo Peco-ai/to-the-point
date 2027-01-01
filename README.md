@@ -113,3 +113,20 @@ MIT License — see [LICENSE](LICENSE).
 
 ## Citation
 If using this project in academic work, cite its repository and release version. A formal author record/DOI can be added by the owner after publication.
+### Claude Kurulum Rehberi (Türkçe)
+
+To the Point'i Claude'un Türkçe arayüzünde kullanmak için:
+
+1. [Beta sürümünün indirme sayfasına](https://github.com/Peco-ai/to-the-point/releases/tag/v1.2.0-beta) gidin.
+2. Assets bölümünden `to-the-point-skill-v1.2.0.zip` dosyasını indirin.
+3. Claude hesabınıza giriş yapın.
+4. Sol menüden **Eklentiler (Plugins)** bölümüne girin.
+5. **Ekle (Add) → Eklenti yükle (Upload plugin)** seçeneğine tıklayın.
+6. İndirdiğiniz ZIP dosyasını açmadan yükleyin.
+7. **Sohbette dene (Try in chat)** seçeneğine tıklayın.
+8. Analiz etmek istediğiniz akademik makaleleri PDF formatında yükleyin.
+9. Aşağıdaki komutu verin:
+
+> Yüklediğim makaleleri To the Point kullanarak analiz et ve potansiyel araştırma boşluklarını değerlendir.
+
+**Not:** To the Point'in kurulumu Claude'un ücretsiz hesabında başarıyla test edilmiştir. Kullanım limitleri, arayüz seçenekleri ve özelliklerin erişilebilirliği hesabınıza göre değişebilir. To the Point hem Türkçe hem İngilizce çalışabilir.
