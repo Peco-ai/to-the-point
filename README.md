@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/logo.png" alt="To the Point Logo" width="280">
+</p>
 # To the Point
 **Don't just find research gaps. Find the ones that matter.**
 
